@@ -1,0 +1,211 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+nav ul {
+  height: 50px;
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: gray;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav li {
+  padding: 15px 20px;
+  font-size: 20px;
+}
+
+.b {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+
+.hero {
+  background-color: #40E0D0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 10px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2em;
+  color: #333;
+}
+
+.hero p {
+  font-size: 1em;
+  color: #222;
+  margin-top: 10px;
+}
+
+.foto-container {
+  position: relative;
+  width: 280px;
+  max-width: 90%;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+}
+
+.foto-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  transition: opacity 0.5s ease;
+  object-fit: cover;
+}
+
+#fotoToggle {
+  display: none;
+}
+
+.foto2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+#fotoToggle:checked + .foto1 {
+  opacity: 0;
+}
+#fotoToggle:checked ~ .foto2 {
+  opacity: 1;
+}
+
+
+.main1 {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #E0F7FA;
+  justify-content: space-around;
+  align-items: center;
+  margin: 15px 10px;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: left;
+}
+
+.About {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tambahan {
+  font-size: 18px;
+  font-weight: bold;
+  max-width: 400px;
+}
+
+
+.main2 {
+  background-color: #E0F7FA;
+  justify-content: center;
+  border-radius: 20px;
+  margin: 10px;
+  padding: 20px;
+}
+
+.table {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.table img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.biji {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+footer {
+  background-color: gray;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.penutup {
+  color: white;
+  font-size: 1.2em;
+}
+
+.IG {
+  color: white;
+  margin-top: 10px;
+}
+
+.IG a {
+  color: #40E0D0;
+  text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+  nav li {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .foto-container {
+    width: 200px;
+  }
+
+  span {
+    font-size: 18px;
+  }
+
+  .main1 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main2 h3 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.5em;
+  }
+
+  .foto-container {
+    width: 150px;
+  }
+
+  .tambahan {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .penutup {
+    font-size: 1em;
+  }
+}
